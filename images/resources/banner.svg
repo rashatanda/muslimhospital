@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 505" width="1920" height="505">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#071f10"/>
+      <stop offset="45%"  stop-color="#0f4d2a"/>
+      <stop offset="100%" stop-color="#071f10"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#7a5c00"/>
+      <stop offset="40%"  stop-color="#ffd700"/>
+      <stop offset="60%"  stop-color="#ffe966"/>
+      <stop offset="100%" stop-color="#7a5c00"/>
+    </linearGradient>
+    <!-- subtle tile -->
+    <pattern id="tile" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="30" r="1.5" fill="#ffffff" opacity="0.04"/>
+      <line x1="0" y1="30" x2="60" y2="30" stroke="#ffffff" stroke-width="0.3" opacity="0.04"/>
+      <line x1="30" y1="0" x2="30" y2="60" stroke="#ffffff" stroke-width="0.3" opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1920" height="505" fill="url(#bg)"/>
+  <rect width="1920" height="505" fill="url(#tile)"/>
+
+  <!-- Gold top & bottom bars -->
+  <rect x="0" y="0"   width="1920" height="7" fill="url(#gold)"/>
+  <rect x="0" y="498" width="1920" height="7" fill="url(#gold)"/>
+
+  <!-- Inner gold border lines -->
+  <rect x="40" y="22" width="1840" height="2" fill="#ffd700" opacity="0.35"/>
+  <rect x="40" y="481" width="1840" height="2" fill="#ffd700" opacity="0.35"/>
+  <rect x="40" y="22" width="2" height="461" fill="#ffd700" opacity="0.35"/>
+  <rect x="1878" y="22" width="2" height="461" fill="#ffd700" opacity="0.35"/>
+
+  <!-- Corner bracket ornaments -->
+  <polyline points="40,22 40,70 90,70"   fill="none" stroke="#ffd700" stroke-width="2.5" opacity="0.6"/>
+  <polyline points="1880,22 1880,70 1830,70" fill="none" stroke="#ffd700" stroke-width="2.5" opacity="0.6"/>
+  <polyline points="40,483 40,435 90,435" fill="none" stroke="#ffd700" stroke-width="2.5" opacity="0.6"/>
+  <polyline points="1880,483 1880,435 1830,435" fill="none" stroke="#ffd700" stroke-width="2.5" opacity="0.6"/>
+
+  <!-- Crescent moon  -->
+  <circle cx="960" cy="110" r="38" fill="#ffd700"/>
+  <circle cx="975" cy="98"  r="30" fill="#0f4d2a"/>
+  <!-- Star -->
+  <polygon fill="#ffd700"
+    points="960,72 963.5,83 975,83 965.5,90 969,101 960,94 951,101 954.5,90 945,83 956.5,83"/>
+
+  <!-- Decorative diamond chain -->
+  <g opacity="0.5" fill="none" stroke="#ffd700" stroke-width="1.5">
+    <polygon points="750,110 762,98  774,110 762,122"/>
+    <polygon points="784,110 796,98  808,110 796,122"/>
+    <line x1="774" y1="110" x2="784" y2="110" stroke="#ffd700" stroke-width="1"/>
+    <polygon points="1146,110 1158,98 1170,110 1158,122"/>
+    <polygon points="1112,110 1124,98 1136,110 1124,122"/>
+    <line x1="1136" y1="110" x2="1146" y2="110" stroke="#ffd700" stroke-width="1"/>
+  </g>
+
+  <!-- Horizontal divider -->
+  <line x1="200" y1="162" x2="1720" y2="162" stroke="#ffd700" stroke-width="1" opacity="0.3"/>
+
+  <!-- Bismillah  بسم الله الرحمن الرحيم -->
+  <text
+    x="960" y="155"
+    font-family="'Traditional Arabic', 'Arabic Typesetting', 'Scheherazade New', 'Amiri', 'Noto Naskh Arabic', serif"
+    font-size="32"
+    fill="#ffd700"
+    text-anchor="middle"
+    direction="rtl"
+    unicode-bidi="bidi-override"
+    letter-spacing="4"
+    opacity="0.9">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</text>
+
+  <!-- Main Arabic title: مستشفى مسلم ساكي -->
+  <text
+    x="960" y="300"
+    font-family="'Traditional Arabic', 'Arabic Typesetting', 'Scheherazade New', 'Amiri', 'Noto Naskh Arabic', serif"
+    font-size="110"
+    font-weight="bold"
+    fill="#ffffff"
+    text-anchor="middle"
+    direction="rtl"
+    unicode-bidi="bidi-override"
+    letter-spacing="2">مستشفى مسلم ساكي</text>
+
+  <!-- Gold underline -->
+  <line x1="300" y1="322" x2="1620" y2="322" stroke="url(#gold)" stroke-width="2.5"/>
+
+  <!-- Arabic tagline: المعرفة · الرعاية · الخدمة -->
+  <text
+    x="960" y="385"
+    font-family="'Traditional Arabic', 'Arabic Typesetting', 'Scheherazade New', 'Amiri', 'Noto Naskh Arabic', serif"
+    font-size="34"
+    fill="#ffd700"
+    text-anchor="middle"
+    direction="rtl"
+    unicode-bidi="bidi-override"
+    letter-spacing="6">المعرفة  ·  الرعاية  ·  الخدمة</text>
+
+  <!-- English subtitle -->
+  <text
+    x="960" y="435"
+    font-family="Georgia, serif"
+    font-size="16"
+    fill="#a8e6c3"
+    text-anchor="middle"
+    letter-spacing="4">KNOWLEDGE  ·  CARE  ·  SERVICE</text>
+
+</svg>

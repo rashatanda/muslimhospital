@@ -1,5 +1,5 @@
 /***************************************************************************************************************
-||||||||||||||||||||||||||||       MASTER STYLESHEET FOR DOCTORS POINT          ||||||||||||||||||||||||||||||||
+||||||||||||||||||||||||||||       MASTER STYLESHEET FOR Muslim Hospital Saki          ||||||||||||||||||||||||||||||||
 ****************************************************************************************************************
 ||||||||||||||||||||||||||||              TABLE OF CONTENT                  ||||||||||||||||||||||||||||||||||||
 ****************************************************************************************************************
@@ -432,7 +432,11 @@ input,textarea {
 /*logo*/
 
 .main-logo {
-  margin: 20px 0px 20px;
+  margin: 10px 0px 10px;
+}
+.main-logo img {
+  height: 80px;
+  width: auto;
 }
 
 /*menu*/
@@ -603,7 +607,7 @@ input,textarea {
 */
 
 .page-title{
-  background: url(../images/resources/banner.jpg)no-repeat;
+  background: url(../images/resources/banner.svg)no-repeat;
   margin-top: -105px;
   padding: 245px 0px 140px;
   /* overflow: hidden; */

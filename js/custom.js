@@ -842,7 +842,7 @@ $('input[name="time"]').ptTimeSelect();
 
 
 // instance of fuction while Document ready event	
-jQuery(document).on('load', function () {
+jQuery(document).ready(function () {
 	(function ($) {
 		revolutionSliderActiver();	
 		mainmenu();	
